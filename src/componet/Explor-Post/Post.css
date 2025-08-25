@@ -1,0 +1,17 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+} 
+input{
+    border: 9px solid rgb(80, 21, 80);
+    /* width: 200px; */
+    width: 600px;
+}
+ input:hover{
+    border: 5px solid rgb(247, 160, 247);
+ }
+button{
+    border: none;
+    background-color: rgb(218, 205, 218);
+}

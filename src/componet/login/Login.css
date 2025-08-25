@@ -1,0 +1,50 @@
+.width-contanier {
+    width: 800px;
+    margin: auto;
+    padding-top: 70px;
+}
+
+.login {
+    background-color: rgb(233, 200, 233);
+    /* height: 500px; */
+    width: 800px;
+    border-radius: 20px;
+}
+
+.filed {
+    padding-top: 30px;
+    padding-left: 30px;
+}
+
+label {
+    font-size: 20px;
+}
+
+input {
+    border: none;
+    padding-left: 10px;
+    width: 60%;
+    outline: none;
+    font-size: large;
+    height: 40px;
+    border-radius: 5px;
+}
+
+.hover-line:hover {
+    border: 4px solid rgb(236, 179, 236);
+
+}
+.otp-btn{
+    padding: 5px;
+    font-size: 20px;
+    color: black;
+    margin-top: 20px;
+    border: none;
+    background-color: rgb(236, 236, 193);
+    border-radius: 10px  ;
+
+}
+.otp-btn:hover{
+    background-color: plum;
+    color: blue;
+}
